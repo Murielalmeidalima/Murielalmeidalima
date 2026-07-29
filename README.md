@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá, eu sou a Muriel 👋
 
-<!--
-**Murielalmeidalima/Murielalmeidalima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação apaixonada por resolver problemas com código, com foco em **desenvolvimento web** e **automação em Python** — e interesse crescente em **segurança da informação**.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🎓 Cursando Bacharelado em Ciência da Computação — conclusão prevista em 2028
+- 💻 Construindo projetos práticos em **React** e **JavaScript**
+- 🐍 Automatizando tarefas e explorando back-end com **Python**
+- 🔐 Estudando segurança da informação (certificação Cisco em andamento)
+- 🎯 Buscando minha primeira oportunidade como **Desenvolvedor(a) Front-end** ou **Full Stack Júnior**
+
+## 🛠️ Tecnologias
+
+`HTML` · `CSS` · `JavaScript` · `React` · `Python` · `SQL` · `Git & GitHub`
+
+## 📌 Projetos em destaque
+
+> Em construção — novos projetos sendo adicionados enquanto evoluo em React, Python e segurança de aplicações web.
+
+<!-- Quando os próximos projetos estiverem prontos, adicione aqui no formato:
+### [Nome do Projeto](link-do-repo)
+Uma linha curta explicando o que o projeto faz e qual problema resolve.
+**Stack:** React, Python, etc.
 -->
+
+## 📫 Contato
+
+- [LinkedIn](https://www.linkedin.com/in/muriel-almeida-9b3259315/)
+
+---
+*Este perfil está em evolução constante — cada commit é um passo na minha jornada como desenvolvedora.*
